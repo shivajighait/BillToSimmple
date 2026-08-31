@@ -1,0 +1,6 @@
+{
+  "name": "Simmple Store Billing",
+  "description": "Billing, invoice generation, and WhatsApp dispatch system with receipt viewer and admin catalog management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
